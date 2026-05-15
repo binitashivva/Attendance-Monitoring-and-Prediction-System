@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="../css/teacher.css">
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script> 
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <span class="logo">Attendance System</span>
+        <button class="btn-logout" onclick="logout()">Logout</button>
+    </nav>
+
+    <div class="main-card">
+        <header>
+            <h2>📋 Mark Attendance</h2>
+        </header>
+
+        <div class="filters">
+            <div class="input-group">
+                <label>Select Class</label>
+                <select id="class">
+                    <option value="CSE-H">CSE-H</option>
+                    <option value="CSE-I">CSE-I</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Select Subject</label>
+                <select id="subject">
+                    <option value="JP">JP</option>
+                    <option value="DBMS">DBMS</option>
+                    <option value="DAA">DAA</option>
+                    <option value="ATC">ATC</option>
+                    <option value="GS">GS</option>
+                    <option value="DBMS Lab">DBMS Lab</option>
+                    <option value="JP Lab">JP Lab</option>
+                    <option value="Coding">Coding</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Select Date</label>
+                <input type="date" id="date">
+            </div>
+        </div>
+
+        <button class="btn-load" onclick="loadStudents()">Load Students</button>
+        
+        <hr class="divider">
+        
+        <div id="studentList" class="student-container">
+            <p class="placeholder-text">Click "Load Students" to view the list.</p>
+            
+            </div>
+
+        <button class="btn-save" onclick="saveAttendance()">Save Attendance</button>
+    </div>
+
+    <script src="../js/firebase.js"></script>
+    <script src="../js/teacher.js"></script>
+</body>
+</html>

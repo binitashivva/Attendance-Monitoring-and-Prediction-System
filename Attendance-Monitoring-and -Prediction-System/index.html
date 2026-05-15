@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attendance Prediction System</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+  <script src="js/firebase.js"></script>
+  <script src="js/auth.js"></script>
+
+</head>
+
+<body>
+
+<h1>Attendance Prediction System</h1>
+
+<div class="container">
+
+  <div class="box">
+    <h3>Teacher Login</h3>
+    <button onclick="login('teacher')">Login with Google</button>
+  </div>
+
+  <div class="box">
+    <h3>Student Login</h3>
+    <button onclick="login('student')">Login with Google</button>
+  </div>
+
+</div>
+</body>
+</html>

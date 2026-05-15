@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+
+  <link rel="stylesheet" href="../css/student.css">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🎓 Student Dashboard</h1>
+
+    <button onclick="logout()" class="logout-btn">Logout</button>
+
+
+    <h2 id="studentName"></h2>
+
+    <!-- Attendance Card -->
+    <div class="card">
+      <h3>Cumulative Attendance</h3>
+      <p id="attendanceValue">0%</p>
+      <p id="attendanceDetails"></p>
+    </div>
+
+    <!-- Alert Section -->
+    <div class="card alert" id="alertBox">
+      <h3>⚠️ Attendance Alert</h3>
+      <p id="alertMessage">No risk detected</p>
+    </div>
+
+  </div>
+
+  <script src="../js/firebase.js"></script>
+  <script src="../js/student.js"></script>
+
+</body>
+
+</html>
